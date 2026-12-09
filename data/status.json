@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:50:52Z",
+  "generated_at": "2026-12-09T21:48:58Z",
   "monitors": [
     {
       "id": "www",
@@ -17,9 +17,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 880,
+      "response_ms": 744,
       "error": null,
-      "last_check": "2026-12-09T06:50:52Z"
+      "last_check": "2026-12-09T21:48:58Z"
     },
     {
       "id": "account",
@@ -37,9 +37,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 1369,
+      "response_ms": 1278,
       "error": null,
-      "last_check": "2026-12-09T06:50:52Z"
+      "last_check": "2026-12-09T21:48:58Z"
     },
     {
       "id": "pan",
@@ -57,9 +57,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 671,
+      "response_ms": 580,
       "error": null,
-      "last_check": "2026-12-09T06:50:52Z"
+      "last_check": "2026-12-09T21:48:58Z"
     },
     {
       "id": "work",
@@ -77,9 +77,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 687,
+      "response_ms": 609,
       "error": null,
-      "last_check": "2026-12-09T06:50:52Z"
+      "last_check": "2026-12-09T21:48:58Z"
     }
   ],
   "events": []
